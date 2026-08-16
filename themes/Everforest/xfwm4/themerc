@@ -1,0 +1,16 @@
+active_color_1=#2d353b
+inactive_color_1=#232a2e
+active_border_color=#232a2e
+active_text_color=#a7c080
+inactive_text_color=#859289
+button_layout=O|HMC
+button_offset=1
+button_spacing=1
+full_width_title=true
+inactive_border_color=#232a2e
+maximized_offset=1
+show_app_icon=true
+title_alignment=left
+title_horizontal_offset=2
+title_vertical_offset_active=1
+title_vertical_offset_inactive=1

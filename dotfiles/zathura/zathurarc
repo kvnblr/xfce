@@ -1,0 +1,13 @@
+#Enable copy clipboard
+set selection-clipboard clipboard
+
+# general settings
+set page-padding 0
+
+set recolor true
+
+# color scheme
+include forest
+
+# color scheme
+# include everforest

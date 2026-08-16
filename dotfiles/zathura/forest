@@ -1,0 +1,47 @@
+# --- Notification / General ---
+set notification-bg             "#3C1928"
+set notification-fg             "#4E6356"
+set notification-error-bg       "#3C1928"
+set notification-error-fg       "#DDDDDD"
+set notification-warning-bg     "#3C1928"
+set notification-warning-fg     "#DDDDDD"
+
+# --- Statusbar ---
+set statusbar-bg                "#3C1928"
+set statusbar-fg                "#4E6356"
+
+# --- Inputbar ---
+set inputbar-bg                 "#3C1928"
+set inputbar-fg                 "#4E6356"
+
+# --- Completion ---
+set completion-bg               "#3C1928"
+set completion-fg               "#4E6356"
+set completion-highlight-bg     "#4E6356"
+set completion-highlight-fg     "#DDDDDD"
+set completion-group-bg         "#3C1928"
+set completion-group-fg         "#1C1C1B"
+
+# --- Index / Sidebar ---
+set index-bg                    "#3C1928"
+set index-fg                    "#4E6356"
+set index-active-bg             "#4E6356"
+set index-active-fg             "#DDDDDD"
+
+# --- Document View & Recolor ---
+set default-bg                  "#3C1928"
+set default-fg                  "#BFC282"
+
+# Enable true-color document recoloring by default
+set recolor                     "true"
+set recolor-lightcolor          "#3C1928"
+set recolor-darkcolor           "#BFC282"
+set recolor-keephue             "false"
+
+# --- Highlights ---
+set highlight-color             "#BFC282"
+set highlight-active-color      "#DDDDDD"
+set highlight-transparency      0.5
+
+# --- Tooltips / Misc ---
+set window-title-basename       "true"

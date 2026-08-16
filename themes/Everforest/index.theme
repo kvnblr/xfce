@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=Everforest
+Type=X-GNOME-Metatheme
+Comment=
+
+[X-GNOME-Metatheme]
+GtkTheme=Everforest
+MetacityTheme=Everforest
+IconTheme=buuf-nestort
+GtkColorScheme=
+CursorTheme=
+CursorSize=16
